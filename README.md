@@ -18,7 +18,7 @@ Google Colab에서 `ATLAS_Main.ipynb`를 열고 위에서부터 셀을 실행합
 
 | 입력 (`examples/`) | 기대 결과 |
 |---|---|
-| examples | 파일 내에 동봉한 PDF와 txt 파일의 내용에 따라서 개인화 추천 내용이 one-step cultivation에 더 가깝게 설정됩니다. |
+| PaperPDFs, Papers_ATLAS | 파일 내에 동봉한 PDF와 txt 파일의 내용에 따라서 개인화 추천 내용이 one-step cultivation에 더 가깝게 설정됩니다. |
 
 'examples'에 있는 내용을 활용해서 실행할 수 있습니다.
 약 300 편의 논문을 PubMed에서 정보를 가지고 와서 그룹으로 분류합니다.
